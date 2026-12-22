@@ -1,0 +1,29 @@
+unchanged: exit 0 | 0 failure(s); India rows 12540, UK rows 246
+line dropped: exit 1 | FAIL India: 12539 rows, expected 12540
+last line dropped: exit 1 | FAIL India: 12539 rows, expected 12540
+duplicate line: exit 1 | FAIL India: 12541 rows, expected 12540
+two lines swapped: exit 1 | FAIL India s_no 12.1: out of sequence after 10.1
+7-digit HS code: exit 1 | FAIL India s_no 301.1: HS code '0101210' is not 8 digits
+HS code out of order: exit 1 | FAIL India s_no 301.1: HS code 01012100 out of order after 03055920
+sub-item under another code: exit 1 | FAIL India s_no 1546.2: sub-item code 99999999 differs from its line's 21069099
+empty description: exit 1 | FAIL India s_no 701.1: empty description
+undefined category: exit 1 | FAIL India s_no 101.1: category 'E6' is not defined in Annex 2A
+unknown unit: exit 1 | FAIL India s_no 101.1: unit 'kilo' not recognised
+base rate off by one: exit 1 | FAIL India s_no 2.1: base rate 34 is not the sum of 30+0+0+3
+compound duty cut short: exit 1 | FAIL India s_no 5831.1: bcd '20.0% or Rs. 140 per kg.,' is neither a number nor a complete duty
+word in the cess column: exit 1 | FAIL India s_no 5831.1: aidc 'Rs.' is not a number
+word in the surcharge column: exit 1 | FAIL India s_no 5831.1: sws 'higher' not recognised
+irregular rate changed: exit 1 | FAIL India s_no 436.1: base rate '44/4', expected '44/40'
+E5 given the wrong date: exit 1 | FAIL India s_no 583.1: outcome does not match category E5
+whisky shown at the wrong end rate: exit 1 | FAIL India s_no 1583.1: outcome does not match category 75%, R10 to 40%
+exclusion shown as duty free: exit 1 | FAIL India s_no 1.1: outcome does not match category Exclusion
+quota code moved to another quota: exit 1 | FAIL India: codes under TRQ - ICE differ from the Annex 2A list: ['87034010']
+minimum price category mislabelled: exit 1 | FAIL India: codes under MIP differ from the Annex 2A list: ['22082091']
+page out of range: exit 1 | FAIL India s_no 12090.1: page 1402 out of range or order
+missing source_doc: exit 1 | FAIL India s_no 901.1: missing source_doc
+UK line dropped: exit 1 | FAIL UK: 245 rows, expected 246
+UK duplicate: exit 1 | FAIL UK 0203.29.15: duplicate
+UK bad code: exit 1 | FAIL UK '203.11': not a commodity code
+UK chapter missing: exit 1 | FAIL UK: chapters missing ['88']
+UK exclusion shown as duty free: exit 1 | FAIL UK 0203.11.10: outcome does not match category U
+source PDF altered: exit 1 | FAIL source file source/uk_india_ceta_annex2a_a_schedules_tariff_commitments_of_india.pdf missing or changed since build

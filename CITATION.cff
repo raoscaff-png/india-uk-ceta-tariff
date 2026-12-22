@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "India and UK CETA: tariff commitments, line by line"
+version: "1.0"
+authors:
+  - family-names: Yadav
+    given-names: Anil
+    affiliation: RAOSCAFF
+  - name: RAOSCAFF
+    website: "https://raoscaff.com"
+url: "https://raoscaff.com/trade/india-uk"
+repository-code: "https://github.com/raoscaff-png/india-uk-ceta-tariff"
+license: CC-BY-4.0
+date-released: 2026-12-23
+keywords: [India, United Kingdom, CETA, free trade agreement, tariff schedule, customs duty, trade policy, open data]
+abstract: "India's 12,090 tariff commitments at HS 8 digits and the UK's 246 schedule entries under the India and UK Comprehensive Economic and Trade Agreement, in force 15 July 2026, with base rate, category, outcome and date. Built from the official GOV.UK schedules and matched in full against a second, independent reading."
