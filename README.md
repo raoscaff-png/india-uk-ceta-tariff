@@ -1,5 +1,7 @@
 # India and UK CETA: tariff commitments, line by line
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25552489.svg)](https://doi.org/10.5281/zenodo.25552489)
+
 Every tariff commitment in the India and United Kingdom Comprehensive Economic and Trade Agreement (in force 15 July 2026), read from the official schedules and put in two tables.
 
 - **India's schedule:** 12,090 tariff lines at HS 8 digits, with the duty components, base rate, staging category, what the line ends at and when. 450 sub-items that carry their own row bring the table to 12,540 rows.
@@ -70,7 +72,7 @@ UK entries cover different amounts of trade: one can be a whole chapter and anot
 
 ## How to cite
 
-Yadav, Anil and RAOSCAFF (2026). *India and UK CETA: tariff commitments, line by line*, version 1.0. RAOSCAFF. https://github.com/raoscaff-png/india-uk-ceta-tariff
+Yadav, Anil and RAOSCAFF (2026). *India and UK CETA: tariff commitments, line by line*, version 1.0. RAOSCAFF. https://doi.org/10.5281/zenodo.25552489
 
 ## Licence
 
